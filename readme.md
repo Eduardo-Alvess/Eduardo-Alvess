@@ -65,10 +65,10 @@
   <h3>Estatísticas</h3>
   <br>
   <div style="display: flex; gap: 10px; justify-content: center; margin-bottom: 10px;">
-    <img alt="Resumo das estatísticas do GitHub" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Eduardo-Alvess&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=%239b8ce3&text_color=%239b8ce3&icon_color=%239b8ce3"/>
-    <img alt="Linguagem mais utilizada" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Eduardo-Alvess&theme=github_dark&bg_color=0d1117&title_color=%239b8ce3&text_color=%239b8ce3&icon_color=%239b8ce3"/>
+    <img alt="Resumo das estatísticas do GitHub" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Eduardo-Alvess&theme=dracula&hide_border=true"/>
+    <img alt="Linguagem mais utilizada" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Eduardo-Alvess&theme=dracula&hide_border=true"/>
   </div>
-  <img alt="Detalhes do perfil" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Eduardo-Alvess&theme=github_dark&bg_color=0d1117&title_color=%239b8ce3&text_color=%239b8ce3&icon_color=%239b8ce3"/>
+  <img alt="Detalhes do perfil" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Eduardo-Alvess&theme=dracula&hide_border=true"/>
 </div>
 
 <br>
