@@ -48,7 +48,7 @@
             </p>
           </div>
           <a href="https://github.com/Eduardo-Alvess/Portfolio-Eduardo-Alves.git">
-            <img src="https://github-readme-stats.vercel.app/api/pin/?username=Eduardo-Alvess&repo=Portfolio-Eduardo-Alves&theme=github_dark&hide_border=true" alt="Portfólio">
+            <img src="https://github-readme-stats.vercel.app/api/pin/?username=Eduardo-Alvess&repo=Portfolio-Eduardo-Alves&theme=dracula&hide_border=true" alt="Portfólio">
           </a>
         </div>
       </td>
